@@ -1,0 +1,25 @@
+{
+  "name": "dsh-plugin-breathing-input",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness Web UI plugin that adds a sleek breathing-light glow animation to prompt inputs and editors.",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.mjs",
+    "install:web": "node scripts/install.mjs"
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "cordis",
+    "plugin",
+    "ui-theme",
+    "breathing-light"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
